@@ -1,11 +1,29 @@
-# React + TypeScript + Vite
+# Deontic LLM Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Deontic LLM is an experimental playground for testing deontic-logic-inspired prompts and safety policies on large language models. This frontend provides a fast, React + TypeScript + Vite UI for exploring prompts, comparing responses, and visualizing how rule changes impact downstream reasoning. It ships with hot-reload tooling, shared component primitives, and lint rules so contributors can focus on building interaction flows instead of wiring up the dev stack from scratch.
+
+## Key Features
+
+- **Rapid iteration loop** – Vite-powered HMR keeps UI feedback tight while tweaking prompts or visualization widgets.
+- **Typed component system** – TypeScript + ESLint defaults prevent common runtime regressions when evolving complex prompt editors.
+- **Composable panels** – Designed to host multiple model views (baseline vs. deontic-constrained) for side-by-side inspection.
+- **Extensible tooling** – Follows standard React conventions, making it easy to graft on custom charts, inspectors, or moderation hints.
+
+## Tech Stack & Tooling
+
+- React + TypeScript + Vite development environment
+- ESLint with the Vite React presets for Fast Refresh
+- Optional SWC- or Babel-backed React plugins depending on performance needs
 
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+## Additional Resources
+
+- [YouTube](https://www.youtube.com)
+- [Instagram](https://www.instagram.com)
 
 ## React Compiler
 
